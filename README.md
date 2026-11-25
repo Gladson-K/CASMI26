@@ -1,5 +1,9 @@
 # ENVEDA-CASMI26 — CPU-first retrieval, model assets and 10-hour Optuna search
 
+## Description
+
+CPU-first CASMI26 metabolomics workspace for public assets and resumable Optuna architecture search.
+
 This revision upgrades the supplied CASMI26 project to bootstrap its public repositories, competition files, optional public spectral libraries and pretrained DreaMS weights, and to run a resumable 10-hour CPU hyperparameter search.
 
 ## What is included
