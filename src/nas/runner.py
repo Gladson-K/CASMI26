@@ -7,7 +7,6 @@ from __future__ import annotations
 import json, math, os, time
 from pathlib import Path
 import numpy as np
-import optuna
 import pandas as pd
 
 ADDUCTS = {
@@ -129,6 +128,8 @@ def _query_scores(query, library, params, top_k=25):
 
 
 def run_retrieval_nas(train_df, config, timeout_seconds=36000, n_trials=100000):
+    import optuna
+
     seed = int(config['project'].get('seed', 42))
     n = len(train_df)
     if n < 10: raise ValueError(f'Need at least 10 usable training spectra, found {n}.')

@@ -1,0 +1,23 @@
+{
+  "name": "CASMI26 Upgrade",
+  "slug": "casmi26_upgrade",
+  "repo": "https://github.com/Gladson-K/CASMI26",
+  "tagline": "Molecular structure elucidation pipeline",
+  "description": "Data preparation, training and inference scripts for a CASMI challenge pipeline.",
+  "version": "0.1.0",
+  "stack": [
+    "Python",
+    "ML",
+    "Cheminformatics"
+  ],
+  "safety": null,
+  "checks": [
+    "python -m pytest -q",
+    "python -m compileall -q src scripts"
+  ],
+  "links": {
+    "Repository": "https://github.com/Gladson-K/CASMI26",
+    "README": "https://github.com/Gladson-K/CASMI26#readme"
+  },
+  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+}
