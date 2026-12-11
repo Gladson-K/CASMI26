@@ -19,5 +19,14 @@
     "Repository": "https://github.com/Gladson-K/CASMI26",
     "README": "https://github.com/Gladson-K/CASMI26#readme"
   },
-  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+  "footer": "Read-only local console · synthetic/demo data only",
+  "domain": "Health & Bioscience",
+  "accent": "#f08f8f",
+  "use_cases": [
+    "Run CPU-friendly metabolomics baselines.",
+    "Search model/training configurations with Optuna.",
+    "Prepare CASMI submission artifacts from public data."
+  ],
+  "quick_start": "python -m src.cli bootstrap --help",
+  "models": []
 }
